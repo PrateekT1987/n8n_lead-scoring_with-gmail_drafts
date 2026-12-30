@@ -1,0 +1,61 @@
+{
+  "run_at": "2026-12-30T14:29:13.951680+00:00",
+  "image": "n8nio/n8n:2.50.22",
+  "workflow_file": "workflows/lead-triage-production.json",
+  "import_stdout_tail": [
+    "Migrations in progress, please do NOT stop the process."
+  ],
+  "n8n_import_exit_code": 0,
+  "workflow_id": "lead-triage-prod-v1",
+  "workflow_name": "Lead Triage — Score, Sheet & Gmail Draft",
+  "node_count": 17,
+  "checks": [
+    {
+      "check": "imports with 17 nodes",
+      "ok": true,
+      "detail": "got 17"
+    },
+    {
+      "check": "no credentials or credential IDs embedded",
+      "ok": true,
+      "detail": "found credentials key"
+    },
+    {
+      "check": "Gmail node creates drafts only",
+      "ok": true,
+      "detail": "unexpected Gmail params"
+    },
+    {
+      "check": "no Gmail send endpoint or operation",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "Save Lead to Google Sheet: appendOrUpdate matched on lead_id",
+      "ok": true,
+      "detail": "unexpected Sheets params"
+    },
+    {
+      "check": "Update Sheet with Draft: appendOrUpdate matched on lead_id",
+      "ok": true,
+      "detail": "unexpected Sheets params"
+    },
+    {
+      "check": "LLM nodes call the OpenAI-compatible endpoint with Bearer auth",
+      "ok": true,
+      "detail": "['https://api.openai.com/v1/chat/completions', 'https://api.openai.com/v1/chat/completions']"
+    },
+    {
+      "check": "production graph has no local mock or Ollama URLs",
+      "ok": true,
+      "detail": "local URL found in production JSON"
+    },
+    {
+      "check": "webhook is POST /webhook/lead-intake with responseNode mode",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "passed": true,
+  "failures": []
+}

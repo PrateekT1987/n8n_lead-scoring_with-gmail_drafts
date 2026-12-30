@@ -1,0 +1,475 @@
+{
+  "run_at": "2026-12-30T14:28:38.298023+00:00",
+  "finished_at": "2026-12-30T14:36:52.757050+00:00",
+  "webhook": "http://127.0.0.1:5678/webhook/lead-intake",
+  "llm": "qwen2.5:3b-instruct (Ollama, local)",
+  "scoring_rules": "starter-v1 (docs/scoring-rules.md)",
+  "counts": {
+    "leads_sent": 5,
+    "sheet_rows": 5,
+    "drafts": 5,
+    "sends": 0
+  },
+  "tiers": {
+    "demo-001": "Hot",
+    "demo-002": "Hot",
+    "demo-003": "Warm",
+    "demo-004": "Warm",
+    "demo-005": "Cold"
+  },
+  "passed": 90,
+  "failed": 0,
+  "checks": [
+    {
+      "check": "all 5 webhook calls returned HTTP 200",
+      "ok": true,
+      "detail": "demo-001=200, demo-002=200, demo-003=200, demo-004=200, demo-005=200"
+    },
+    {
+      "check": "sheet has 5 rows",
+      "ok": true,
+      "detail": "got 5"
+    },
+    {
+      "check": "sheet headers match config",
+      "ok": true,
+      "detail": "got ['received_at', 'lead_id', 'tier', 'score', 'name', 'email', 'company', 'phone', 'need', 'budget_raw', 'budget_amount_usd', 'timeline_raw', 'timeline_days', 'urgency', 'need_fit', 'score_reasons', 'signals', 'missing_info', 'source', 'disqualifier', 'draft_status', 'draft_id', 'draft_subject', 'draft_created_at']"
+    },
+    {
+      "check": "gmail has 5 drafts",
+      "ok": true,
+      "detail": "got 5"
+    },
+    {
+      "check": "zero send attempts",
+      "ok": true,
+      "detail": "got 0"
+    },
+    {
+      "check": "demo-001: sheet row exists",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "demo-001: tier is Hot",
+      "ok": true,
+      "detail": "got Hot (score 90)"
+    },
+    {
+      "check": "demo-001: score is 90",
+      "ok": true,
+      "detail": "got 90"
+    },
+    {
+      "check": "demo-001: budget is 45000",
+      "ok": true,
+      "detail": "got 45000"
+    },
+    {
+      "check": "demo-001: timeline band is 31_to_90_days",
+      "ok": true,
+      "detail": "days=42"
+    },
+    {
+      "check": "demo-001: need fit is high",
+      "ok": true,
+      "detail": "got high"
+    },
+    {
+      "check": "demo-001: name extracted",
+      "ok": true,
+      "detail": "got Maya Chen"
+    },
+    {
+      "check": "demo-001: company extracted",
+      "ok": true,
+      "detail": "got Northstar Retail Group"
+    },
+    {
+      "check": "demo-001: sheet has draft id from Gmail",
+      "ok": true,
+      "detail": "sheet=draft_0001 draft=draft_0001"
+    },
+    {
+      "check": "demo-001: draft_status is drafted_for_review",
+      "ok": true,
+      "detail": "got drafted_for_review"
+    },
+    {
+      "check": "demo-001: draft recipient matches lead",
+      "ok": true,
+      "detail": "got maya.chen@northstarretail.example"
+    },
+    {
+      "check": "demo-001: draft subject present and reasonable",
+      "ok": true,
+      "detail": "len=35 subject='Next step on your AI triage project'"
+    },
+    {
+      "check": "demo-001: draft body 55-190 words",
+      "ok": true,
+      "detail": "61 words"
+    },
+    {
+      "check": "demo-001: draft uses first name",
+      "ok": true,
+      "detail": "first name not found in body"
+    },
+    {
+      "check": "demo-001: draft has no template placeholders",
+      "ok": true,
+      "detail": "placeholder text found"
+    },
+    {
+      "check": "demo-001: draft never mentions internal tier/score",
+      "ok": true,
+      "detail": "internal scoring language found"
+    },
+    {
+      "check": "demo-001: Hot draft invites a call",
+      "ok": true,
+      "detail": "no call invitation"
+    },
+    {
+      "check": "demo-002: sheet row exists",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "demo-002: tier is Hot",
+      "ok": true,
+      "detail": "got Hot (score 100)"
+    },
+    {
+      "check": "demo-002: score is 100",
+      "ok": true,
+      "detail": "got 100"
+    },
+    {
+      "check": "demo-002: budget is 30000",
+      "ok": true,
+      "detail": "got 30000"
+    },
+    {
+      "check": "demo-002: timeline band is within_30_days",
+      "ok": true,
+      "detail": "days=21"
+    },
+    {
+      "check": "demo-002: need fit is high",
+      "ok": true,
+      "detail": "got high"
+    },
+    {
+      "check": "demo-002: name extracted",
+      "ok": true,
+      "detail": "got Daniel Okafor"
+    },
+    {
+      "check": "demo-002: company extracted",
+      "ok": true,
+      "detail": "got Lumen & Ledger"
+    },
+    {
+      "check": "demo-002: sheet has draft id from Gmail",
+      "ok": true,
+      "detail": "sheet=draft_0002 draft=draft_0002"
+    },
+    {
+      "check": "demo-002: draft_status is drafted_for_review",
+      "ok": true,
+      "detail": "got drafted_for_review"
+    },
+    {
+      "check": "demo-002: draft recipient matches lead",
+      "ok": true,
+      "detail": "got daniel.okafor@lumenledger.example"
+    },
+    {
+      "check": "demo-002: draft subject present and reasonable",
+      "ok": true,
+      "detail": "len=47 subject='Next step on your onboarding automation project'"
+    },
+    {
+      "check": "demo-002: draft body 55-190 words",
+      "ok": true,
+      "detail": "75 words"
+    },
+    {
+      "check": "demo-002: draft uses first name",
+      "ok": true,
+      "detail": "first name not found in body"
+    },
+    {
+      "check": "demo-002: draft has no template placeholders",
+      "ok": true,
+      "detail": "placeholder text found"
+    },
+    {
+      "check": "demo-002: draft never mentions internal tier/score",
+      "ok": true,
+      "detail": "internal scoring language found"
+    },
+    {
+      "check": "demo-002: Hot draft invites a call",
+      "ok": true,
+      "detail": "no call invitation"
+    },
+    {
+      "check": "demo-003: sheet row exists",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "demo-003: tier is Warm",
+      "ok": true,
+      "detail": "got Warm (score 65)"
+    },
+    {
+      "check": "demo-003: score is 65",
+      "ok": true,
+      "detail": "got 65"
+    },
+    {
+      "check": "demo-003: budget is 12000",
+      "ok": true,
+      "detail": "got 12000"
+    },
+    {
+      "check": "demo-003: timeline band is over_90_days",
+      "ok": true,
+      "detail": "days=152"
+    },
+    {
+      "check": "demo-003: need fit is high",
+      "ok": true,
+      "detail": "got high"
+    },
+    {
+      "check": "demo-003: name extracted",
+      "ok": true,
+      "detail": "got Priya Raman"
+    },
+    {
+      "check": "demo-003: company extracted",
+      "ok": true,
+      "detail": "got Cedar & Sage Interiors"
+    },
+    {
+      "check": "demo-003: sheet has draft id from Gmail",
+      "ok": true,
+      "detail": "sheet=draft_0003 draft=draft_0003"
+    },
+    {
+      "check": "demo-003: draft_status is drafted_for_review",
+      "ok": true,
+      "detail": "got drafted_for_review"
+    },
+    {
+      "check": "demo-003: draft recipient matches lead",
+      "ok": true,
+      "detail": "got priya@cedarandsage.example"
+    },
+    {
+      "check": "demo-003: draft subject present and reasonable",
+      "ok": true,
+      "detail": "len=33 subject=\"Next steps for Priya Raman's lead\""
+    },
+    {
+      "check": "demo-003: draft body 55-190 words",
+      "ok": true,
+      "detail": "75 words"
+    },
+    {
+      "check": "demo-003: draft uses first name",
+      "ok": true,
+      "detail": "first name not found in body"
+    },
+    {
+      "check": "demo-003: draft has no template placeholders",
+      "ok": true,
+      "detail": "placeholder text found"
+    },
+    {
+      "check": "demo-003: draft never mentions internal tier/score",
+      "ok": true,
+      "detail": "internal scoring language found"
+    },
+    {
+      "check": "demo-003: Warm draft uses low-pressure language",
+      "ok": true,
+      "detail": "no low-pressure framing"
+    },
+    {
+      "check": "demo-004: sheet row exists",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "demo-004: tier is Warm",
+      "ok": true,
+      "detail": "got Warm (score 60)"
+    },
+    {
+      "check": "demo-004: score is 60",
+      "ok": true,
+      "detail": "got 60"
+    },
+    {
+      "check": "demo-004: budget is 6000",
+      "ok": true,
+      "detail": "got 6000"
+    },
+    {
+      "check": "demo-004: timeline band is 31_to_90_days",
+      "ok": true,
+      "detail": "days=60"
+    },
+    {
+      "check": "demo-004: need fit is high",
+      "ok": true,
+      "detail": "got high"
+    },
+    {
+      "check": "demo-004: name extracted",
+      "ok": true,
+      "detail": "got Tom Becker"
+    },
+    {
+      "check": "demo-004: company extracted",
+      "ok": true,
+      "detail": "got Becker Home Services"
+    },
+    {
+      "check": "demo-004: sheet has draft id from Gmail",
+      "ok": true,
+      "detail": "sheet=draft_0004 draft=draft_0004"
+    },
+    {
+      "check": "demo-004: draft_status is drafted_for_review",
+      "ok": true,
+      "detail": "got drafted_for_review"
+    },
+    {
+      "check": "demo-004: draft recipient matches lead",
+      "ok": true,
+      "detail": "got tom@beckerhomeservices.example"
+    },
+    {
+      "check": "demo-004: draft subject present and reasonable",
+      "ok": true,
+      "detail": "len=40 subject=\"Next step for Tom's job-intake assistant\""
+    },
+    {
+      "check": "demo-004: draft body 55-190 words",
+      "ok": true,
+      "detail": "63 words"
+    },
+    {
+      "check": "demo-004: draft uses first name",
+      "ok": true,
+      "detail": "first name not found in body"
+    },
+    {
+      "check": "demo-004: draft has no template placeholders",
+      "ok": true,
+      "detail": "placeholder text found"
+    },
+    {
+      "check": "demo-004: draft never mentions internal tier/score",
+      "ok": true,
+      "detail": "internal scoring language found"
+    },
+    {
+      "check": "demo-004: Warm draft uses low-pressure language",
+      "ok": true,
+      "detail": "no low-pressure framing"
+    },
+    {
+      "check": "demo-005: sheet row exists",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "demo-005: tier is Cold",
+      "ok": true,
+      "detail": "got Cold (score 4)"
+    },
+    {
+      "check": "demo-005: score is 4",
+      "ok": true,
+      "detail": "got 4"
+    },
+    {
+      "check": "demo-005: budget is None",
+      "ok": true,
+      "detail": "got None"
+    },
+    {
+      "check": "demo-005: timeline band is unknown",
+      "ok": true,
+      "detail": "days=None"
+    },
+    {
+      "check": "demo-005: need fit is low",
+      "ok": true,
+      "detail": "got low"
+    },
+    {
+      "check": "demo-005: name extracted",
+      "ok": true,
+      "detail": "got Aisha Khan"
+    },
+    {
+      "check": "demo-005: company extracted",
+      "ok": true,
+      "detail": "got State University"
+    },
+    {
+      "check": "demo-005: sheet has draft id from Gmail",
+      "ok": true,
+      "detail": "sheet=draft_0005 draft=draft_0005"
+    },
+    {
+      "check": "demo-005: draft_status is drafted_for_review",
+      "ok": true,
+      "detail": "got drafted_for_review"
+    },
+    {
+      "check": "demo-005: draft recipient matches lead",
+      "ok": true,
+      "detail": "got aisha.khan@stateuniversity.example"
+    },
+    {
+      "check": "demo-005: draft subject present and reasonable",
+      "ok": true,
+      "detail": "len=25 subject='Academic Research Request'"
+    },
+    {
+      "check": "demo-005: draft body 55-190 words",
+      "ok": true,
+      "detail": "59 words"
+    },
+    {
+      "check": "demo-005: draft uses first name",
+      "ok": true,
+      "detail": "first name not found in body"
+    },
+    {
+      "check": "demo-005: draft has no template placeholders",
+      "ok": true,
+      "detail": "placeholder text found"
+    },
+    {
+      "check": "demo-005: draft never mentions internal tier/score",
+      "ok": true,
+      "detail": "internal scoring language found"
+    },
+    {
+      "check": "demo-005: Cold draft politely declines research pitch",
+      "ok": true,
+      "detail": "no polite decline"
+    }
+  ],
+  "failures": []
+}

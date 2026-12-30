@@ -1,0 +1,47 @@
+[
+  {
+    "submission_id": "demo-001",
+    "submitted_at": "2026-12-30T09:15:00Z",
+    "name": "Maya Chen",
+    "email": "maya.chen@northstarretail.example",
+    "company": "Northstar Retail Group",
+    "phone": "+1 415 555 0142",
+    "budget": "$40,000-$50,000",
+    "message": "Hi, I'm Maya Chen, COO at Northstar Retail Group. We run about 60 stores and a 12-person customer support team. We want an AI assistant that can triage incoming customer emails and draft replies for our agents, with a human approving each reply. We'd like it live in about six weeks. Our board-approved budget is $45,000."
+  },
+  {
+    "submission_id": "demo-002",
+    "submitted_at": "2026-12-30T10:40:00Z",
+    "name": "Daniel Okafor",
+    "email": "daniel.okafor@lumenledger.example",
+    "phone": "+1 312 555 0188",
+    "message": "Hello, I'm Daniel Okafor, Head of Operations at Lumen & Ledger, a 35-person accounting firm. Every new client gets stuck in the same onboarding loop: engagement letter, document requests, and reminders are all handled by hand. I want to automate that workflow in our existing practice-management tools. Budget is $30,000 and we need it working within three weeks before tax season ramps up."
+  },
+  {
+    "submission_id": "demo-003",
+    "submitted_at": "2026-12-30T12:05:00Z",
+    "name": "Priya Raman",
+    "email": "priya@cedarandsage.example",
+    "company": "Cedar & Sage Interiors",
+    "budget": "$10,000-$15,000",
+    "message": "Hi, Priya here from Cedar & Sage Interiors. We're a 12-person interior design studio. Our lead follow-up is inconsistent: enquiries sit in a shared inbox and nobody owns the next step. I'd like a simple system that routes new enquiries and drafts follow-up emails for the studio manager to approve. We're planning around $12,000 for this and want to start the project around May, so there's no rush."
+  },
+  {
+    "submission_id": "demo-004",
+    "submitted_at": "2026-12-30T14:20:00Z",
+    "fullName": "Tom Becker",
+    "email": "tom@beckerhomeservices.example",
+    "company_name": "Becker Home Services",
+    "phone_number": "+1 602 555 0119",
+    "budget_range": "up to $6,000",
+    "project_details": "Hi, Tom Becker here, owner of Becker Home Services. We're a 9-person HVAC and plumbing company. Quotes and booking requests come in by email and web form, and I lose track of who has been answered. I'd like a lightweight job-intake assistant that extracts the job details, tags urgent requests, and drafts a reply for me to approve. We can invest up to $6,000 and I'd like it running by the end of February."
+  },
+  {
+    "submission_id": "demo-005",
+    "submitted_at": "2026-12-30T16:45:00Z",
+    "name": "Aisha Khan",
+    "email": "aisha.khan@stateuniversity.example",
+    "company": "State University",
+    "message": "Dear Sir or Madam, I am a master's student at State University researching how small businesses adopt AI assistants. I am looking for companies to participate in a 20-minute interview and a short survey for my thesis. This is for academic research only and there is no budget or purchase involved. I would be grateful for any help or referrals."
+  }
+]

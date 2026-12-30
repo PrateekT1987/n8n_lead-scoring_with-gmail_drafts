@@ -1,0 +1,189 @@
+[
+  {
+    "submission_id": "demo-001",
+    "http_status": 200,
+    "elapsed_seconds": 103.49,
+    "response": {
+      "ok": true,
+      "lead_id": "demo-001",
+      "tier": "Hot",
+      "score": 90,
+      "score_reasons": [
+        "Budget: $45,000 -> 55/55 ($25,000+)",
+        "Timeline: 42 days -> 15/25 (31-90 days)",
+        "Need fit: high -> 20/20",
+        "Hot gate met: score 90 >= 70, budget >= $10,000, timeline <= 90 days, fit high"
+      ],
+      "lead": {
+        "name": "Maya Chen",
+        "company": "Northstar Retail Group",
+        "email": "maya.chen@northstarretail.example",
+        "need": "We want an AI assistant to triage customer emails and draft replies for our agents, with a human approving each reply, to be live in about six weeks.",
+        "budget_usd": 45000,
+        "timeline_days": 42,
+        "need_fit": "high"
+      },
+      "draft": {
+        "id": "draft_0001",
+        "subject": "Next step on your AI triage project"
+      },
+      "sheet": {
+        "sheet": "Leads",
+        "row": 2,
+        "updated_range": "Leads!A2:X2"
+      },
+      "human_review_required": true,
+      "next_step": "Open Gmail > Drafts, review the reply, then send it manually."
+    }
+  },
+  {
+    "submission_id": "demo-002",
+    "http_status": 200,
+    "elapsed_seconds": 86.54,
+    "response": {
+      "ok": true,
+      "lead_id": "demo-002",
+      "tier": "Hot",
+      "score": 100,
+      "score_reasons": [
+        "Budget: $30,000 -> 55/55 ($25,000+)",
+        "Timeline: 21 days -> 25/25 (Within 30 days)",
+        "Need fit: high -> 20/20",
+        "Hot gate met: score 100 >= 70, budget >= $10,000, timeline <= 90 days, fit high"
+      ],
+      "lead": {
+        "name": "Daniel Okafor",
+        "company": "Lumen & Ledger",
+        "email": "daniel.okafor@lumenledger.example",
+        "need": "Automate the onboarding process for new clients using existing practice-management tools.",
+        "budget_usd": 30000,
+        "timeline_days": 21,
+        "need_fit": "high"
+      },
+      "draft": {
+        "id": "draft_0002",
+        "subject": "Next step on your onboarding automation project"
+      },
+      "sheet": {
+        "sheet": "Leads",
+        "row": 3,
+        "updated_range": "Leads!A3:X3"
+      },
+      "human_review_required": true,
+      "next_step": "Open Gmail > Drafts, review the reply, then send it manually."
+    }
+  },
+  {
+    "submission_id": "demo-003",
+    "http_status": 200,
+    "elapsed_seconds": 102.2,
+    "response": {
+      "ok": true,
+      "lead_id": "demo-003",
+      "tier": "Warm",
+      "score": 65,
+      "score_reasons": [
+        "Budget: $12,000 -> 40/55 ($10,000-$24,999)",
+        "Timeline: 152 days -> 5/25 (Over 90 days)",
+        "Need fit: high -> 20/20",
+        "Not Hot: score 65 is below 70",
+        "Not Hot: timeline is missing or over 90 days"
+      ],
+      "lead": {
+        "name": "Priya Raman",
+        "company": "Cedar & Sage Interiors",
+        "email": "priya@cedarandsage.example",
+        "need": "We want to route new enquiries and draft follow-up emails for the studio manager to approve. We plan to spend around $12,000 and start the project by end of May.",
+        "budget_usd": 12000,
+        "timeline_days": 152,
+        "need_fit": "high"
+      },
+      "draft": {
+        "id": "draft_0003",
+        "subject": "Next steps for Priya Raman's lead"
+      },
+      "sheet": {
+        "sheet": "Leads",
+        "row": 4,
+        "updated_range": "Leads!A4:X4"
+      },
+      "human_review_required": true,
+      "next_step": "Open Gmail > Drafts, review the reply, then send it manually."
+    }
+  },
+  {
+    "submission_id": "demo-004",
+    "http_status": 200,
+    "elapsed_seconds": 88.24,
+    "response": {
+      "ok": true,
+      "lead_id": "demo-004",
+      "tier": "Warm",
+      "score": 60,
+      "score_reasons": [
+        "Budget: $6,000 -> 25/55 ($5,000-$9,999)",
+        "Timeline: 60 days -> 15/25 (31-90 days)",
+        "Need fit: high -> 20/20",
+        "Not Hot: score 60 is below 70",
+        "Not Hot: budget is below $10,000 or not stated"
+      ],
+      "lead": {
+        "name": "Tom Becker",
+        "company": "Becker Home Services",
+        "email": "tom@beckerhomeservices.example",
+        "need": "A lightweight job-intake assistant that extracts job details, tags urgent requests, and drafts replies for approval.",
+        "budget_usd": 6000,
+        "timeline_days": 60,
+        "need_fit": "high"
+      },
+      "draft": {
+        "id": "draft_0004",
+        "subject": "Next step for Tom's job-intake assistant"
+      },
+      "sheet": {
+        "sheet": "Leads",
+        "row": 5,
+        "updated_range": "Leads!A5:X5"
+      },
+      "human_review_required": true,
+      "next_step": "Open Gmail > Drafts, review the reply, then send it manually."
+    }
+  },
+  {
+    "submission_id": "demo-005",
+    "http_status": 200,
+    "elapsed_seconds": 113.99,
+    "response": {
+      "ok": true,
+      "lead_id": "demo-005",
+      "tier": "Cold",
+      "score": 4,
+      "score_reasons": [
+        "Budget: not stated -> 0/55",
+        "Timeline: not stated; urgency unknown -> 0/25",
+        "Need fit: low -> 4/20",
+        "Hard disqualifier: student_or_research"
+      ],
+      "lead": {
+        "name": "Aisha Khan",
+        "company": "State University",
+        "email": "aisha.khan@stateuniversity.example",
+        "need": "Looking for companies to participate in a 20-minute interview and a short survey for her thesis. This is for academic research only.",
+        "budget_usd": null,
+        "timeline_days": null,
+        "need_fit": "low"
+      },
+      "draft": {
+        "id": "draft_0005",
+        "subject": "Academic Research Request"
+      },
+      "sheet": {
+        "sheet": "Leads",
+        "row": 6,
+        "updated_range": "Leads!A6:X6"
+      },
+      "human_review_required": true,
+      "next_step": "Open Gmail > Drafts, review the reply, then send it manually."
+    }
+  }
+]

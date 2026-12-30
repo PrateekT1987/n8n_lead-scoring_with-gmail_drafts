@@ -1,0 +1,58 @@
+{
+  "run_at": "2026-12-30T14:37:48.081202+00:00",
+  "purpose": "Invalid submissions return HTTP 400 from the Valid Submission? gate and never reach the LLM, Sheets, or Gmail.",
+  "cases": [
+    {
+      "payload": {
+        "submission_id": "bad-email",
+        "name": "No Email",
+        "email": "not-an-email",
+        "message": "We need help automating our intake process."
+      },
+      "http_status": 400,
+      "response": {
+        "ok": false,
+        "error": "A valid email is required.",
+        "errors": [
+          "A valid email is required."
+        ]
+      },
+      "passed": true
+    },
+    {
+      "payload": {
+        "submission_id": "short-message",
+        "name": "Short Message",
+        "email": "lead@example.com",
+        "message": "hi"
+      },
+      "http_status": 400,
+      "response": {
+        "ok": false,
+        "error": "A message of at least 10 characters is required.",
+        "errors": [
+          "A message of at least 10 characters is required."
+        ]
+      },
+      "passed": true
+    },
+    {
+      "payload": {
+        "submission_id": "empty-body"
+      },
+      "http_status": 400,
+      "response": {
+        "ok": false,
+        "error": "A valid email is required. A message of at least 10 characters is required.",
+        "errors": [
+          "A valid email is required.",
+          "A message of at least 10 characters is required."
+        ]
+      },
+      "passed": true
+    }
+  ],
+  "downstream_calls_after_invalid_requests": [],
+  "passed": true,
+  "failures": []
+}

@@ -1,0 +1,55 @@
+{
+  "scoring_rules": "starter-v1 (see docs/scoring-rules.md)",
+  "expected": [
+    {
+      "submission_id": "demo-001",
+      "name": "Maya Chen",
+      "company": "Northstar Retail Group",
+      "budget_amount_usd": 45000,
+      "timeline_band": "31_to_90_days",
+      "need_fit": "high",
+      "score": 90,
+      "tier": "Hot"
+    },
+    {
+      "submission_id": "demo-002",
+      "name": "Daniel Okafor",
+      "company": "Lumen & Ledger",
+      "budget_amount_usd": 30000,
+      "timeline_band": "within_30_days",
+      "need_fit": "high",
+      "score": 100,
+      "tier": "Hot"
+    },
+    {
+      "submission_id": "demo-003",
+      "name": "Priya Raman",
+      "company": "Cedar & Sage Interiors",
+      "budget_amount_usd": 12000,
+      "timeline_band": "over_90_days",
+      "need_fit": "high",
+      "score": 65,
+      "tier": "Warm"
+    },
+    {
+      "submission_id": "demo-004",
+      "name": "Tom Becker",
+      "company": "Becker Home Services",
+      "budget_amount_usd": 6000,
+      "timeline_band": "31_to_90_days",
+      "need_fit": "high",
+      "score": 60,
+      "tier": "Warm"
+    },
+    {
+      "submission_id": "demo-005",
+      "name": "Aisha Khan",
+      "company": "State University",
+      "budget_amount_usd": null,
+      "timeline_band": "unknown",
+      "need_fit": "low",
+      "score": 4,
+      "tier": "Cold"
+    }
+  ]
+}

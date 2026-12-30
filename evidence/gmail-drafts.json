@@ -1,0 +1,82 @@
+[
+  {
+    "id": "draft_0001",
+    "message": {
+      "id": "msg_0001",
+      "threadId": "thread_0001",
+      "labelIds": [
+        "DRAFT"
+      ],
+      "to": "maya.chen@northstarretail.example",
+      "subject": "Next step on your AI triage project",
+      "body": "Hi Maya, I appreciate you sharing your need to have an AI assistant triage customer emails for your team. Your timeline of six weeks is near-term and important. I invite you to a 20-minute discovery call this week to discuss how we can move forward. Please reply with two times that suit you. Best regards, Jordan Lee Client Partner Lighthouse Automation",
+      "lead_id": "demo-001",
+      "tier": "Hot"
+    },
+    "created_at": "2026-12-30T14:30:21.751603+00:00"
+  },
+  {
+    "id": "draft_0002",
+    "message": {
+      "id": "msg_0002",
+      "threadId": "thread_0002",
+      "labelIds": [
+        "DRAFT"
+      ],
+      "to": "daniel.okafor@lumenledger.example",
+      "subject": "Next step on your onboarding automation project",
+      "body": "Hi Daniel, I understand your need to automate the onboarding process for new clients using existing tools. Your team is looking to streamline this process within the next three weeks, which is a high priority. I would love to schedule a 20-minute discovery call this week to discuss how we can help. Please reply with two times that suit you, and we can move forward from there. Best regards,\nJordan Lee\nClient Partner\nLighthouse Automation",
+      "lead_id": "demo-002",
+      "tier": "Hot"
+    },
+    "created_at": "2026-12-30T14:31:48.298508+00:00"
+  },
+  {
+    "id": "draft_0003",
+    "message": {
+      "id": "msg_0003",
+      "threadId": "thread_0003",
+      "labelIds": [
+        "DRAFT"
+      ],
+      "to": "priya@cedarandsage.example",
+      "subject": "Next steps for Priya Raman's lead",
+      "body": "Hi Priya, I understand you're looking to streamline your lead follow-up process and have a budget of $12,000 to start by the end of May. Your team needs consistent routing of new enquiries and draft follow-up emails for approval. No pressure, I suggest we schedule a short exploratory call whenever it suits you. What specific areas of your current process do you think could benefit from automation? Best regards, Jordan Lee Client Partner Lighthouse Automation",
+      "lead_id": "demo-003",
+      "tier": "Warm"
+    },
+    "created_at": "2026-12-30T14:33:30.476599+00:00"
+  },
+  {
+    "id": "draft_0004",
+    "message": {
+      "id": "msg_0004",
+      "threadId": "thread_0004",
+      "labelIds": [
+        "DRAFT"
+      ],
+      "to": "tom@beckerhomeservices.example",
+      "subject": "Next step for Tom's job-intake assistant",
+      "body": "Hi Tom, understanding you need a lightweight job-intake assistant to extract job details, tag urgent requests, and draft replies for approval by the end of February. No pressure, I suggest we schedule a short exploratory call whenever it suits you. What specific areas of your current process do you think could benefit from this tool? Best regards,\nJordan Lee\nClient Partner\nLighthouse Automation",
+      "lead_id": "demo-004",
+      "tier": "Warm"
+    },
+    "created_at": "2026-12-30T14:34:58.736993+00:00"
+  },
+  {
+    "id": "draft_0005",
+    "message": {
+      "id": "msg_0005",
+      "threadId": "thread_0005",
+      "labelIds": [
+        "DRAFT"
+      ],
+      "to": "aisha.khan@stateuniversity.example",
+      "subject": "Academic Research Request",
+      "body": "Hi Aisha, I understand you're looking for companies to participate in a 20-minute interview and a short survey for your thesis. This is for academic research only. We are not able to help with research or survey requests. If you have any other academic research needs, feel free to reach out. Best regards,\nJordan Lee\nClient Partner\nLighthouse Automation",
+      "lead_id": "demo-005",
+      "tier": "Cold"
+    },
+    "created_at": "2026-12-30T14:36:52.721720+00:00"
+  }
+]
